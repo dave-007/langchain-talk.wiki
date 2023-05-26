@@ -5,6 +5,7 @@
 - Challenges of ChatGPT
 - How LangChain addresses these challenges
 - My Stack
+  - StreamLit - share my apps - share.streamlit.com
 - Build a POC using each concept
   - Chain
   - 
