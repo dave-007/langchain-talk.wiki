@@ -1,0 +1,16 @@
+- Hello
+- Survey/Poll
+- Intro
+- ChatGPT in 3 minutes
+- Challenges of ChatGPT
+- How LangChain addresses these challenges
+- My Stack
+- Build a POC using each concept
+  - Chain
+  - 
+  - 
+  - Memory
+  - 
+  - Agent
+- Next Steps
+- Q & A
