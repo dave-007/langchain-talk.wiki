@@ -7,11 +7,12 @@
 - My Stack
   - StreamLit - share my apps - share.streamlit.com
 - Build a POC using each concept
-  - Chain
-  - 
-  - 
+  - Models
+  - Prompts
+  - Indexes
   - Memory
-  - 
-  - Agent
+  - Chains
+  - Agentsste
+  
 - Next Steps
 - Q & A
