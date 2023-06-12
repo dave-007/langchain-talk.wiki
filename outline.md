@@ -13,7 +13,15 @@
   - Chains
   - Agents
 - Beyond Notebooks
-  - StreamLit - share my apps - share.streamlit.com 
+  - Apps
+    - StreamLit 
+      - https://share.streamlit.com 
+    - ChainLit
+      - https://docs.chainlit.io/langchain
   - LangFlow
+    - demo
 - Next Steps
+  - Learning Targets
+    - Indexes
+      - Pinecone hackathon
 - Q & A
