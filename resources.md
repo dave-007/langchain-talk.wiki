@@ -26,5 +26,5 @@
 
 
 
-## HuggingDace
+## HuggingFace
 - [NLP Course](https://huggingface.co/learn/nlp-course/chapter1/1)
