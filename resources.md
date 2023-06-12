@@ -1,8 +1,15 @@
 # Resources
 
+## Prompt Engineering
+
+- [LearnPrompting.or](https://learnprompting.org)
+## OpenAI
+- [OpenAI Cookbook](https://github.com/openai/openai-cookbook)
+
 ## LangChain
 - [Tutorials](https://python.langchain.com/en/latest/getting_started/tutorials.html)
 - [Chatbot](https://blog.langchain.dev/langchain-chat/) - (chatbot not working ATM but good resources for building chatbots, [LangChain discord](https://discord.com/invite/6adMQxSpJS) )
+- [Awesome Langchain - Repo](https://github.com/kyrolabs/awesome-langchain)
 ### Nick Renotte
 - [LangChain Crash Course: Build a AutoGPT app in 25 minutes!](https://www.youtube.com/watch?v=MlK6SIjcjE8)
 ### Sam Witteveen
