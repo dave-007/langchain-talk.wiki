@@ -1,4 +1,4 @@
 Welcome to the langchain-talk wiki!
 
 
-[Resources](./resources.md)
+[Just Code Outline](./outline_just_code.md)
