@@ -1,3 +1,6 @@
+- Building a LangChain tool to assist students writing book reports on a topic of interest. 
+  - Refer to ChatGPT thread: https://chat.openai.com/share/69aa9262-2164-41fc-9cb3-360cd21d8113
+
 - LangChain Tutorials
 > Use Colab or ?
 
