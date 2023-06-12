@@ -4,15 +4,16 @@
 - ChatGPT in 3 minutes
 - Challenges of ChatGPT
 - How LangChain addresses these challenges
-- My Stack
-  - StreamLit - share my apps - share.streamlit.com
+
 - Build a POC using each concept
   - Models
   - Prompts
   - Indexes
   - Memory
   - Chains
-  - Agentsste
-  
+  - Agents
+- Beyond Notebooks
+  - StreamLit - share my apps - share.streamlit.com 
+  - LangFlow
 - Next Steps
 - Q & A

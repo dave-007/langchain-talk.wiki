@@ -1,0 +1,3 @@
+- what are the most surprising prompts to use with chatgpt?
+- what was the 2nd prompt you suggested?
+- please answer as though I typed in the 2nd prompt
